@@ -29,8 +29,12 @@ Image provided to LLM:
 
 This is the [generated output](./docs/july-22-2026-harvard-resume-format.html) which I will refactor.
 
+This is the whate the generated HTML looks like unaltered:
+![](./docs/generated-harvard-resume-unaltered.jpg)
+
 ## HTML Adjustments
 
-- UTF 8 will support most languages. I plan on using only English so I left this meta tag in
+- UTF 8 will support most languages. I plan on using only English so I left this meta tag in.
 - Because we will be applying mobile styling to our website we'll add the viewport meta tag width=device-width so mobile styling scales normally.
-- We'll extract our styles into its own stylesheet after we are happy
+- We'll extract our styles into its own stylesheet after we are happy with our HTML markup.
+- We'll simplify our HTML markup css selector to be as minimal as possible.
