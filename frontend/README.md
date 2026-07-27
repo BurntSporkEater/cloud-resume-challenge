@@ -38,3 +38,28 @@ This is the whate the generated HTML looks like unaltered:
 - Because we will be applying mobile styling to our website we'll add the viewport meta tag width=device-width so mobile styling scales normally.
 - We'll extract our styles into its own stylesheet after we are happy with our HTML markup.
 - We'll simplify our HTML markup css selector to be as minimal as possible.
+
+## Serve Static Website Locally
+
+We need to serve our static website locally so we can start using stylesheets externally from our HTML page in a Cloud Developer Environment (CDE).
+
+> This is not necessary with local development
+
+Assuming we have node install we'll use the simple web-server http-server
+
+### Install HTTP Server
+
+''' sh
+npm i http-server -g
+'''
+
+https://www.npmjs.com/package/http-server
+
+### Server Website
+
+http-server will server a public folder by default where the command is run.
+
+'''sh
+cd frontend
+http-server
+'''
