@@ -63,3 +63,7 @@ http-server will server a public folder by default where the command is run.
 cd frontend
 http-server
 '''
+
+## Image File Size Considerations
+
+I have a background image that was 298KB.
