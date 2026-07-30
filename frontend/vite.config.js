@@ -8,7 +8,8 @@ export default defineConfig({
   resolve: {
     alias: {
       'components': path.resolve(__dirname, './src/components'),
-      'css': path.resolve(__dirname, './assets/stylesheets'),
+      "pages": path.resolve(__dirname, 'src/pages'),
+      'css': path.resolve(__dirname, 'src/assets/stylesheets'),
     }
   }
 })
