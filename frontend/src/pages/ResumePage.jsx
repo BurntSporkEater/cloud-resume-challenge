@@ -1,38 +1,22 @@
 import React from 'react';
 import 'css/pages/resume.css'
 
+import ResumeHeader from 'components/resume/ResumeHeader'
+import ResumeSectionItem from 'components/resume/ResumeSectionItem'
+import resumeData from 'data/resumeData';
+
 export default function ResumePage() {
   return (
     <>
-      <section className='header'>
-      <h1>Khai Hoan Nguyen</h1>
-      <p>
-        Home or Campus Street Address 
-        &bull; 
-        City, State Zip 
-        &bull; 
-        youremail@college.harvard.edu 
-        &bull; 
-        +1-234-567-8901
-      </p>
-    </section>
-    <section className="education">
+      <ResumeHeader {...resumeData.header}></ResumeHeader>
+
+      <section className="education">
       <h2>Education</h2>
       <div className='item'>
-        <div className="item-heading">
-          <div className='info'>
-            <h3>South County High School</h3>
-            <div className='GPA'>GPA: 4.24</div>
-            <div className='SAT'>SAT: 1500</div>
-            <div className='ACT'>ACT: 32</div>
-          </div>
-          <div className='details'>
-              <div className='location'>Lorton, VA</div>
-              <div className='date'>2028</div>
-          </div>
-        </div>
+      <ResumeSectionItem {...resumeData.sections.education}></ResumeSectionItem>
       </div>
-    </section>
+      </section>
+
     <section className="experience">
       <h2>Experience</h2>
       <div className='item'>
