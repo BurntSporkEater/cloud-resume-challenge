@@ -2,21 +2,26 @@ import React from 'react';
 import { NavLink } from 'react-router';
 
 export default function ResumeSectionItem(props) {
-  console.log(props)
+  const item = props.item;
+
   return (
     
         <div className="item-heading">
           <div className='info'>
-            <h3>{props.title}</h3>
-            <p>{props.subtitle}</p>
-            <div className='GPA'>GPA: {props.gpa}</div>
-            <div className='SAT'>SAT: {props.sat}</div>
-            <div className='ACT'>ACT: {props.act}</div>
+            <h3>{item.title}</h3>
+            <p>{item.subtitle}</p>
+          {Array.isArray(item.desc) && item.desc.length > 0 && (
+          <ul>
+            {item.desc.map((text) => (
+              <li key={text}>{text}</li>
+              ))}
+          </ul>
+          )}
           </div>
           <div className='details'>
-              <div className='location'>{props.location}</div>
-              <div className='date'>{props.date}</div>
+              <div className='location'>{item.location}</div>
+              <div className='date'>{item.date}</div>
           </div>
-        </div>
+     </div>
   );
 }

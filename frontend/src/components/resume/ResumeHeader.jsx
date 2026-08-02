@@ -1,17 +1,17 @@
 import React from 'react';
-import { NavLink } from 'react-router';
 
 export default function ResumeHeader(props) {
-  console.log(props)
+  const person = props.person;
+
   return (
     <section className='header'>
-      <h1>{ props.name }</h1>
+      <h1>{ person.name }</h1>
       <p>
-        <span className='address'>{props.address}</span>
+        <span className='address'>{person.address}</span>
         <span className='bull'>&bull;</span>
-        <span className='email'>{props.email}</span>
-        <span className='null'>&bull;</span>
-        <span className='phone'>{props.phone}</span>
+        <span className='email'>{person.email}</span>
+        <span className='bull'>&bull;</span>
+        <span className='phone'>{person.phone}</span>
       </p>
     </section>
   );
