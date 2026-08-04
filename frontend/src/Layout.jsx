@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import Header from 'components/Header'
-import { Outlet, NavLink, useLocation } from 'react-router'
+import { Outlet, NavLink, useLocation } from 'react-router-dom'
 import 'css/default.css'
 
 export default function Layout() {
@@ -26,11 +26,13 @@ export default function Layout() {
   return (
     <>
       <Header></Header>
-      <article>
+      <div className='content-wrap'>
         <div className='content'>
-          <Outlet></Outlet>
+          <article>
+            <Outlet></Outlet>
+          </article>
         </div>
-      </article>
+      </div>
     </>
   )
 }

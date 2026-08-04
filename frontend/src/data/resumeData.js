@@ -2,7 +2,7 @@ const resumeData = {
   person: {
     name: "Khai Hoan Nguyen",
     address: "Home or Campus Street Address, City, State Zip",
-    email: "youremail@college.harvard.edu",
+    email: "khaihoannguyenwork@gmail.com",
     phone: "+1-234-567-8901",
   },
   sections: {

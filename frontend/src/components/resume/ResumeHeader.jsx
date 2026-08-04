@@ -9,7 +9,7 @@ export default function ResumeHeader(props) {
       <p>
         <span className='address'>{person.address}</span>
         <span className='bull'>&bull;</span>
-        <span className='email'>{person.email}</span>
+        <span className='email'><a href={`mailto:${person.email}`}>{person.email}</a></span>
         <span className='bull'>&bull;</span>
         <span className='phone'>{person.phone}</span>
       </p>
