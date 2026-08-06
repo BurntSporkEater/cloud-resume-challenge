@@ -1,3 +1,4 @@
+@import './../breakpoints.css';
 
 body[location='projects'] {
     .projects {
@@ -6,9 +7,6 @@ body[location='projects'] {
         gap: 16px;
     }
     .project_item {
-        display: flex;
-        flex-direction: row;
-        gap: 16px;
         .project_info {
             flex-direction: column;
             gap: 8px;
@@ -16,6 +14,31 @@ body[location='projects'] {
                 padding-top: 4px;
                 padding-bottom: 16px;
             }
+        }
+    }
+}
+
+@media (--small-only) {
+    body[location='projects'] {
+        .project_item {
+        flex-direction: column;
+        gap: 16px;
+        .project_info {
+            padding-bottom: 16px;
+        }
+        }
+        .thumb {
+            text-align: center;
+        }
+    }
+}
+
+@media (--medium-up) {
+    body[location='projects'] {
+        .project_item {
+        display: flex;
+        flex-direction: row;
+        gap: 16px;
         }
     }
 }

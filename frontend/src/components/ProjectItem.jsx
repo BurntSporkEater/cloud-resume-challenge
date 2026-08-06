@@ -11,7 +11,9 @@ export default function ProjectItem(props) {
             <p>{project.desc}</p>
             <NavLink className='button front' to={`/projects/${project.handle}`}>View Project Details</NavLink>
         </div>
+        <NavLink className='thumb' to={`/projects/${project.handle}`}>
         <img src={project.thumbnail}></img>
+        </NavLink>
     </div>
   );
 }

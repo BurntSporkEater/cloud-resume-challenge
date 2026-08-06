@@ -1,4 +1,4 @@
-@import 'css/breakpoints';
+@import './../breakpoints.css';
 
 body[location='resume']  {
     section.header {
