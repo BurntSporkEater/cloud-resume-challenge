@@ -1,10 +1,16 @@
 import React from 'react';
-import 'css/pages/resume.css'
+import 'css/pages/projects.css'
+import projectsData from 'data/projectsData'
+import ProjectItem from 'components/ProjectItem'
 
-export default function Projects() {
+export default function ProjectPage() {
     return (
         <>
-        projects
+            <div className='projects'>
+                {projectsData.map((project) => (
+                    <ProjectItem key={project.handle} project={project} />
+                ))}
+            </div>
         </>
     )
 }
