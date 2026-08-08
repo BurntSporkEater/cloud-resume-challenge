@@ -13,6 +13,7 @@ body[location='projects'] {
             p {
                 padding-top: 4px;
                 padding-bottom: 16px;
+                
             }
         }
     }
@@ -39,6 +40,14 @@ body[location='projects'] {
         display: flex;
         flex-direction: row;
         gap: 16px;
+            .project_info {
+                max-width: 577.5px;
+            }
+            
         }
+
+    }
+    .project_finfo {
+        max-width: 908.5px;
     }
 }

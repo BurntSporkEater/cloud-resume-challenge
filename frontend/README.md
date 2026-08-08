@@ -1,16 +1,36 @@
-# React + Vite
+# Frontend Technical Specification
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+- Create a static website that serves an html resume
 
-Currently, two official plugins are available:
+## Resume Format Considerations
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I live in the United States, and a high school student so the contents include:
 
-## React Compiler
+- Contact Information (name, phone number, professional email)
+- Experience (volunteer work, clubs, leadership roles, part-time jobs)
+- Education (high school, expected graduation date, GPA)
+- Skills & Awards
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I'm going to use the [Harvard Resume Template format](https://careerservices.fas.harvard.edu/resources/bullet-point-resume-template/) due to having all these aspects, and the format coming from a respected college in the United States.
 
-## Expanding the Oxlint configuration
+### Harvard Resume Format Generation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+I know how HTML very well, so I'm going let GenAI do the heavy lifting and generate out html and possibly CSS and from there I will manually refactor the code to preferred standard
+
+Prompt to Claude Sonnet 5:
+
+```text
+Convert this resume format into html.
+Please don't use a css framework.
+Please use the least amount of css tags.
+```
+Image provided to LLM:
+![](./docs/harvard-resume-format.jpg)
+
+This is the [generated output](./docs/july-22-2026-harvard-resume-format.html) which I will refactor.
+
+## HTML Adjustments
+
+- UTF 8 will support most languages. I plan on using only English so I left this meta tag in
+- Because we will be applying mobile styling to our website we'll add the viewport meta tag width=device-width so mobile styling scales normally.
+- We'll extract our styles into its own stylesheet after we are happy

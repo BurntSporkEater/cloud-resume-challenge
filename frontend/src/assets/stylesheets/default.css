@@ -104,7 +104,9 @@ div.content {
     text-decoration: none;
     gap: 12px;
     &.l-icon {
-        padding-left: 12px
+        padding-left: 15px;
+        max-width: 280px;
+
     }
     &.front {
         max-width: 256.5px;

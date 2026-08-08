@@ -1,0 +1,23 @@
+[
+  {
+    "name": "SentinelCheck",
+    "handle": "sentinelcheck",
+    "thumbnail": "https://placehold.co/320x200",
+    "desc": "Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et.Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et.",
+    "body_html": "<h1>Hello</h1>\n<p>This is <strong>bold</strong>.</p>"
+  },
+  {
+    "name": "Science Fair 2025-26: Object Detection ML",
+    "handle": "science-fair-2025-26",
+    "thumbnail": "https://placehold.co/320x200",
+    "desc": "Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et.Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et.",
+    "body_html": "<h1>Hello</h1>\n<p>This is <strong>bold</strong>.</p>"
+  },
+  {
+    "name": "FBLA Data Analysis 2025-26",
+    "handle": "fbla-2025-26",
+    "thumbnail": "https://placehold.co/320x200",
+    "desc": "Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et.Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et.",
+    "body_html": "<h1>Hello</h1>\n<p>This is <strong>bold</strong>.</p>"
+  }
+]

@@ -1,6 +1,6 @@
 import React from 'react';
 import 'css/pages/projects.css';
-import projectsData from 'data/projectsData';
+import projectsData from 'data/projectsData.json';
 import {useParams} from "react-router-dom";
 import { NavLink } from 'react-router-dom';
 import { MoveLeft } from 'lucide-react';
@@ -12,13 +12,17 @@ export default function ProjectPage() {
 
     return (
         <>
-            <NavLink className = 'button l-icon' to={`/projects`}>
-                <MoveLeft />
-                Back to All Projects
-            </NavLink>
-            
-            <h1>{project.name}</h1>
-            <p>{project.desc}</p>
+            <div className = 'project_finfo'>
+                <NavLink className = 'button l-icon' to={`/projects`}>
+                    <MoveLeft />
+                    Back to All Projects
+                </NavLink>
+                
+                <h1>{project.name}</h1>
+                <p>{project.desc}</p>
+
+                <div className='markdown' dangerouslySetInnerHTML={{__html: project.body_html}} />
+            </div>
         </>
     )
 }
