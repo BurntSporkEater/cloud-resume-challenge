@@ -5,4 +5,25 @@ We know we should render markdown serverside because client side
 markdown rendering is difficult to implement and provides inconsistent results.
 
 our `render_projects.py` will render our json with the amrkdown into html.
-Eventuall we'll rework this code into our serverless functions.
+Eventually we'll rework this code into our serverless functions.
+
+## Render Items with Frontmatter
+
+Both my projects and blog posts rely on markdown.
+It would probably be better to collect markdown 
+files with front matter and turn those into json objects.
+Maybe everything containe within a directory for data.
+
+eg. `/projects/:handle.markdown`
+eg. `/blog/:data/:handle.markdown`
+
+## Tasks runner with invoker
+
+I am using the taks runner invoke and refactor the render_projects into render_items
+so it can render the projects and the blog.
+
+```sh
+invoke --list
+invoke render-blog
+invoke render-projects
+```sh

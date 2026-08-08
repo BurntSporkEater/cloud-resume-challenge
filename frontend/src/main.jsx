@@ -4,7 +4,7 @@ import {BrowserRouter, Routes, Route} from 'react-router-dom'
 
 import Layout from './Layout.jsx'
 import ResumePage from 'pages/ResumePage'
-import HomePage from 'pages/HomePage'
+import BlogPage from 'pages/BlogPage'
 import ProjectsPage from 'pages/ProjectsPage'
 import ProjectPage from 'pages/ProjectPage'
 
@@ -12,7 +12,7 @@ createRoot(document.querySelector('main')).render(
   <BrowserRouter>
     <Routes>
       <Route element={<Layout />}>
-        <Route path='/' element={<HomePage />} />
+        <Route path='/' element={<BlogPage />} />
         <Route path='/resume' element={<ResumePage />} />
         <Route path='/projects/' element={<ProjectsPage />} />
         <Route path='/projects/:handle' element={<ProjectPage />} />

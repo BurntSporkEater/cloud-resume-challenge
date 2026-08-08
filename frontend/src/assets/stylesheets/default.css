@@ -62,7 +62,7 @@ li {
 }
 
 article {
-    min-width: 0px;
+    max-width: 1000px;
     background: #ffffff;
     display: flex;
     flex-direction: column;
