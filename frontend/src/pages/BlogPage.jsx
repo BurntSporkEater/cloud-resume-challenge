@@ -4,19 +4,22 @@ import 'css/pages/blog.css'
 import blogData from 'data/blogData.json'
 import linksData from 'data/linksData.json'
 import PostItem from 'components/PostItem'
+import ViewCounter from 'components/ViewCounter'
 
 export default function BlogPage() {
     const sortedBlogData = [...blogData].sort((a, b) => new Date(b.date) - new Date(a.date));
+    console.log(import.meta.env.VITE_HELLO_WORLD)
     return (
         <>
             <h1>Khai Hoan Nguyen's Blog</h1>
+            <ViewCounter></ViewCounter>
             <div className='intro-video'>
                 <img src={placehold}/>
             </div>
 
             <section className='links'>
                 {linksData.map((link) => (
-                    <a targe="_blank" href={link.url}>
+                    <a key={link.name} target="_blank" href={link.url}>
                         <span className="icon"> <img src={link.icon}/> </span>
                         <span className="name">{link.name}</span>
                     </a>

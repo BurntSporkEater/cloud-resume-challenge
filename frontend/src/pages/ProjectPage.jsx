@@ -13,11 +13,12 @@ export default function ProjectPage() {
     return (
         <>
             <div className = 'project_finfo'>
-                <NavLink className = 'button l-icon' to={`/projects`}>
-                    <MoveLeft />
-                    Back to All Projects
-                </NavLink>
-                
+                <div className='button_wrap'>
+                    <NavLink className = 'button' to={`/projects`}>
+                        <MoveLeft />
+                        Back to All Projects
+                    </NavLink>
+                </div>
                 <h1>{project.name}</h1>
                 <p>{project.desc}</p>
 

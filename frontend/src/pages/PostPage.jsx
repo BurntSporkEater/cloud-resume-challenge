@@ -14,10 +14,12 @@ export default function PostPage() {
         <>
                 <h1>{post.name}</h1>
                 <div className='date'>{post.date}</div>
-                <NavLink className = 'button l-icon' to={`/`}>
-                    <MoveLeft />
-                    Back to Home
-                </NavLink>
+                <div className='button_wrap'>
+                    <NavLink className = 'button' to={`/`}>
+                        <MoveLeft />
+                        Back to Home
+                    </NavLink>
+                </div>
                 <div className='markdown' dangerouslySetInnerHTML={{__html: post.body_html}} />
         </>
     )
