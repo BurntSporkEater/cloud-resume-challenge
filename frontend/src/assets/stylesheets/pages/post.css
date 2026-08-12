@@ -1,0 +1,9 @@
+body[location='post'] {
+    .date {
+        text-align: center;
+        font-size: 18px;
+    }
+    h1 {
+        padding-bottom: 0px;
+    }
+}

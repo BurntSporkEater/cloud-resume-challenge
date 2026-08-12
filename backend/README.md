@@ -26,4 +26,10 @@ so it can render the projects and the blog.
 invoke --list
 invoke render-blog
 invoke render-projects
-```sh
+```
+
+## Pygments
+
+For our syntex hightlighting for our markdown we need to generate the css.
+pip install Pygments
+pygmentize -S monokai -f html -a .codehilite > pygments.css

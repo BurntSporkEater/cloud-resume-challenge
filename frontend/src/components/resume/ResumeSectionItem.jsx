@@ -8,7 +8,7 @@ export default function ResumeSectionItem(props) {
     
         <div className="item-heading">
           <div className='info'>
-            <h3>{item.title}</h3>
+            <h4>{item.title}</h4>
             <p>{item.subtitle}</p>
           {Array.isArray(item.desc) && item.desc.length > 0 && (
           <ul>

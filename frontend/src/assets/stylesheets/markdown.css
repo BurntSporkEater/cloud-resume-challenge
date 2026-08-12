@@ -1,0 +1,15 @@
+.markdown  { 
+    .codehilite {
+        padding: .04px 16px;
+        border-radius: 8px;
+        margin-bottom: 8px;
+    }
+    p {
+        margin-bottom: 8px;
+        line-height: 1.7em;
+    }
+    img {
+        max-width: 100%;
+        border: solid 1px #c9c7c7;
+    }
+}

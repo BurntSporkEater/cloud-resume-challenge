@@ -1,0 +1,57 @@
+body[location ='blog'] {
+    
+
+    .intro-video img {
+        width: 100%;
+    }
+
+    .links {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 16px;
+        a {
+            img {
+                box-sizing: border-box;
+                background: #1668b6;
+                color: #ffffff;
+                border-radius: 999px;
+                width: 64px;
+                height: 64px;
+                padding: 10px;
+                justify-content: center;
+                object-fit: contain;
+                display: block;
+            }
+
+            span.name {
+                display: none;
+            }
+        }
+    }
+
+    .posts {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        .post_item {
+            display: flex;
+            flex-direction: row;
+            color: #000000;
+            text-decoration: none;
+            gap: 12px;
+            &:hover {
+                text-decoration: underline;
+            }
+            .name {
+                order: 2;
+                font-weight: 600;
+            }
+            .date {
+                order: 1;
+            }
+            
+    }
+    }
+    
+}

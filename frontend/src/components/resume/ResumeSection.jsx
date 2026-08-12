@@ -9,7 +9,7 @@ export default function ResumeSection(props) {
   
   return (
     <section className={handle}>
-      <h2>{props.title}</h2>
+      <h3>{props.title}</h3>
       <div className='items'>
         {section.map((item) => (
           <ResumeSectionItem key={item.id} item={item} />

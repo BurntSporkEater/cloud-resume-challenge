@@ -1,3 +1,4 @@
+import { Heading2 } from 'lucide-react';
 import React from 'react';
 
 export default function ResumeHeader(props) {
@@ -5,7 +6,7 @@ export default function ResumeHeader(props) {
 
   return (
     <section className='header'>
-      <h1>{ person.name }</h1>
+      <h2>{ person.name }</h2>
       <p>
         <span className='address'>{person.address}</span>
         <span className='bull'>&bull;</span>

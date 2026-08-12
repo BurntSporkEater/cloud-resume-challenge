@@ -9,6 +9,7 @@ import resumeData from 'data/resumeData';
 export default function ResumePage() {
   return (
     <>
+      <h1>Khai Hoan Nguyen's Resume</h1>
       <ResumeHeader person = {resumeData.person}></ResumeHeader>
       <ResumeSection title="Education" handle="education" section={resumeData.sections.education}></ResumeSection>
       <ResumeSection title="Experience" handle="experience" section={resumeData.sections.experience}></ResumeSection>
