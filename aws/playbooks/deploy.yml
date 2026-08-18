@@ -12,6 +12,7 @@
     parameters_file: "{{ (playbook_dir, '..', 'vars', 'parameters.yml') | path_join | realpath }}"
     cfn_parameters: 
       BucketName: 'khaihoanresume.space'
+      ACMCertificateArn: 'arn:aws:acm:us-east-1:185884219024:certificate/ce336ebb-1ee4-4edc-a784-7cb24fab821e'
   vars_files:
     - vaults/prod.yml
   tasks:
