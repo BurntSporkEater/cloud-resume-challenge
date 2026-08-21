@@ -67,4 +67,4 @@ class ObstacleDetector:
 ## Detection Data
 This is data of how accurate the model was at detecting obstacles
 
-![](src/assets/images/SF_2025-2026_results.jpg)
+![](/assets/SF-2025-2026-results.jpg)

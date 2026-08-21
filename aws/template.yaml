@@ -3,7 +3,7 @@ Description: Infrastructure for Cloud Resume.
 Parameters:
   BucketName:
     Type: String
-  ACMCertitifactionArn:
+  ACMCertificateArn:
     Type: String
 
 Resources:
@@ -12,15 +12,16 @@ Resources:
     Properties:
       BucketName: !Ref BucketName
       WebsiteConfiguration:
-        IndexDocument: index.html
-        #ErrorDocumentL error.html
-  WWWBucket:
+        RedirectAllRequestsTo:
+          HostName: !Ref BucketName
+          Protocol: https
+  WwwBucket:
     Type: AWS::S3::Bucket
     Properties:
       BucketName: !Sub "www.${BucketName}"
       WebsiteConfiguration:
         IndexDocument: index.html
-        #ErrorDocumentL error.html
+        #ErrorDocument: error.html
   BucketPolicy:
     Type: AWS::S3::BucketPolicy 
     Properties:
@@ -34,17 +35,18 @@ Resources:
                 Service: cloudfront.amazonaws.com
               Action: 
                 - s3:GetObject
-              Resource: !Sub arn: ${AWS::Partition}: s3:::${BucketName}/*
+              Resource: !Sub arn:${AWS::Partition}:s3:::www.${BucketName}/*
               Condition:
                 StringEquals:
-                  AWS:SourceArn: !Sub arn: ${AWS::Partition}: cloudfront::${AWS:: AccountId}: distribution/${CloudFrontDistribution}
+                  AWS:SourceArn: !Sub arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${CloudFrontDistribution}
   OriginAccessControl:
     Type: AWS::CloudFront::OriginAccessControl
     Properties:
-      Name: !Sub ${AWS::StackName}-oac
-      OriginAccessControlOriginType: s3
-      SigningProtocrol: sigv4
-      SigningBehavior: always
+      OriginAccessControlConfig:
+        Name: !Sub ${AWS::StackName}-oac
+        OriginAccessControlOriginType: s3
+        SigningProtocol: sigv4
+        SigningBehavior: always
   CloudFrontDistribution:
     Type: AWS::CloudFront::Distribution
     Properties:
@@ -54,10 +56,11 @@ Resources:
         PriceClass: PriceClass_All
         DefaultRootObject: index.html
         Aliases:
-          - !Ref BucketName
+          - !Sub www.${BucketName}
         Origins:
           - Id: s3Origin
             DomainName: !GetAtt WwwBucket.RegionalDomainName
+            S3OriginConfig: {}
             OriginAccessControlId: !Ref OriginAccessControl
         DefaultCacheBehavior:
           TargetOriginId: s3Origin
@@ -71,22 +74,18 @@ Resources:
         # SPA-style fallback: rewrite 483/404 to /index.html with 200
           - ErrorCode: 403
             ResponseCode: 200
-            ResponsePagePath: !Sub "/index.html"
+            ResponsePagePath: "/index.html"
             ErrorCachingMinTTL: 10
           - ErrorCode: 404
             ResponseCode: 200
-            ResponsePagePath: !Sub "/index.html"
+            ResponsePagePath: "/index.html"
             ErrorCachingMinTTL: 10
-        ViewerCertificate: !If
-          - UseAliases
-          - {
-              AcmCertificateArn: !Ref ACMCertificateArn,
-              SslSupportMethod: sni-only,
-              MinimumProtocolVersion: TLSv1.2_2021
-            }
-          - { CloudFrontDefaultCertification: true }
+        ViewerCertificate:
+          AcmCertificateArn: !Ref ACMCertificateArn
+          SslSupportMethod: sni-only
+          MinimumProtocolVersion: TLSv1.2_2021
         HttpVersion: http2and3
-        IsIPV6Enabled: true
+        IPV6Enabled: true
   RedirectCloudFrontDistribution:
     Type: AWS::CloudFront::Distribution
     Properties:
@@ -111,8 +110,7 @@ Resources:
           CachedMethods: [GET, HEAD]
           CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6 # Managed-CachingOptimized
         ViewerCertificate:
-          AcmCertificateArn: !Ref ACMCertificateArn,
-          SslSupportMethod: sni-only,
+          AcmCertificateArn: !Ref ACMCertificateArn
+          SslSupportMethod: sni-only
           MinimumProtocolVersion: TLSv1.2_2021
         HttpVersion: http2and3
-        IsIPV6Enabled: true

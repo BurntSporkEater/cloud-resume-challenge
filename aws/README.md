@@ -17,7 +17,7 @@ anisible-galaxy collection install amazon.aws
 
 ## Edit Vault
 
-We are going to sore all of our configuration in a vault.
+We are going to store all of our configuration in a vault.
 We don't have to, but just for learning we'll use a vault even for non-sensitive information
 
 ```sh

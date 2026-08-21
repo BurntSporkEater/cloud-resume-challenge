@@ -2,16 +2,16 @@
     {
         "name": "Linkedin",
         "url": "https://www.linkedin.com/in/khai-hoan-nguyen-127490429",
-        "icon": "src/assets/images/linkedin.svg"
+        "icon": "/assets/linkedin.svg"
     },
     {
         "name": "Twitter",
         "url": "https://x.com/KhaiHoanNg",
-        "icon": "src/assets/images/twitter.svg"
+        "icon": "/assets/twitter.svg"
     },
     {
         "name": "Github",
         "url": "https://github.com/BurntSporkEater",
-        "icon": "src/assets/images/github.svg"
+        "icon": "/assets/github.svg"
     }
 ]

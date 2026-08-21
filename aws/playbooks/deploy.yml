@@ -5,9 +5,6 @@
   gather_facts: false
 
   vars:
-    stack_name: "{{ lookup('env','STACK_NAME') }}" 
-    region: "{{ lookup('env', 'AWS_REGION') }}" 
-    profile: "{{ lookup('env', 'AWS_PROFILE') | default(omit, true) }}"
     template_path: "{{ (playbook_dir, '..', 'template.yaml') | path_join | realpath }}" 
     parameters_file: "{{ (playbook_dir, '..', 'vars', 'parameters.yml') | path_join | realpath }}"
     cfn_parameters: 
@@ -18,16 +15,16 @@
   tasks:
     - name: Deploy or Update stack
       amazon.aws.cloudformation:
+        region: "{{ AWS_REGION }}"
         aws_access_key: "{{ AWS_ACCESS_KEY_ID }}"
         aws_secret_key: "{{ AWS_SECRET_ACCESS_KEY }}"
         stack_name: "{{ STACK_NAME }}"
         state: present
-        region: "{{ AWS_REGION }}"
         template_body: "{{ lookup('file', template_path)}}"
         template_parameters: "{{ cfn_parameters }}"
         capabilities:
-          - CAPABILITY_AUTO_EXPAND
           - CAPABILITY_NAMED_IAM
+          - CAPABILITY_AUTO_EXPAND
         on_create_failure: DO_NOTHING
       register: cfn_result
     - name: Show stack outputs
