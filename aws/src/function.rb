@@ -17,7 +17,7 @@ def response (status, body)
   {
     statusCode: status,
     headers: {'Content-Type' => 'application/json' }, 
-    body: JSON.dump (body)
+    body: JSON.dump(body)
   } 
 end
 
@@ -27,8 +27,8 @@ def get_count
     key: { 'pk' => pk_value },
     consistent_read: true
   )
-  count = res.item ? (res.item['count'] || 0) : 0 
-  response(200, { count: count })
+  count = res.item ? (res.item['count'].to_i || 0) : 0 
+  response(200, {count: count })
 end
 
 def increment
@@ -40,7 +40,7 @@ def increment
     expression_attribute_values: { ':incr' => 1, ':zero' => 0 },
     return_values: 'UPDATED_NEW'
   )
-  response(200, { count: res.attributes['count'] })
+  response(200, { count: res.attributes['count'].to_i })
 end
 
 def lambda_handler(event:, context:)

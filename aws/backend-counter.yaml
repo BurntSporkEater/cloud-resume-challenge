@@ -29,9 +29,24 @@ Resources:
     Type: AWS::Serverless::HttpApi
     Properties:
       CorsConfiguration:
-        AllowOrigins: ['*']
-        AllowHeaders: ['*']
-        AllowMethods: ['GET','POST','OPTIONS']
+        AllowOrigins:
+         - https://www.khaihoanresume.space
+        AllowHeaders:
+         - '*'
+        AllowMethods: 
+         - GET
+         - POST
+         - OPTIONS
+      DisableExecuteApiEndpoint: true
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 50
+        ThrottlingRateLimit: 100
+      Domain:
+        DomainName: api-counter.khaihoanresume.space
+        CertificateArn: arn:aws:acm:us-east-1:185884219024:certificate/ce336ebb-1ee4-4edc-a784-7cb24fab821e
+        EndpointConfiguration: REGIONAL
+        Route53:
+          HostedZoneId: Z00601951BQ7SJA9ND0N5
 
   CounterTable:
     Type: AWS::DynamoDB::Table
@@ -51,8 +66,7 @@ Resources:
     Type: AWS::Serverless::Function
     Properties:
       CodeUri: src/
-      Handler: app.lambda_handler
-
+      Handler: function.lambda_handler
       Policies:
         - DynamoDBCrudPolicy:
             TableName: !Ref CounterTable

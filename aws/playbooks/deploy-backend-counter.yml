@@ -1,5 +1,5 @@
 ---
-- name: Build and deplay Ruby Counter
+- name: Build and deploy Ruby Counter
   hosts: localhost
   connection: local
   gather_facts: false
