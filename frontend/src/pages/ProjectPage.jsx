@@ -20,7 +20,6 @@ export default function ProjectPage() {
                     </NavLink>
                 </div>
                 <h1>{project.name}</h1>
-                <p>{project.desc}</p>
 
                 <div className='markdown' dangerouslySetInnerHTML={{__html: project.body_html}} />
             </div>

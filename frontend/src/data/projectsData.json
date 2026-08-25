@@ -2,22 +2,22 @@
   {
     "name": "SentinelCheck",
     "handle": "sentinelcheck",
-    "thumbnail": "https://placehold.co/320x200",
-    "desc": "Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et.",
-    "body_html": "<h1>Hello</h1>\n<p>This is <strong>bold</strong>.</p>"
+    "thumbnail": "https://imgs.search.brave.com/D3fFsn-EgVMwWWNYeTwlQQgf7ndmTf0hxssHDCHSPtI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy8y/LzJlL1NlbnRpbmVs/c19sb2dvLnN2Zw",
+    "desc": "I participated in the Presidential AI App Challenge and focused on the problem of small businesses being swarmed with fake reviews by malicious individuals or groups. We created an app to detect fake reviews using our own machine learning model.",
+    "body_html": "<h2>Our Problem</h2>\n<p>Fake reviews are costing small businesses billions, and scammers use them for extortion</p>\n<h2>Why Now</h2>\n<p>AI lets scammers flood businesses with fake reviews at scale, but small businesses have no affordable way to fight back.</p>\n<h2>Our Solution</h2>\n<p>SentinelCheck detects fake reviews so small business owners can protect their reputation and focus on their business.</p>"
   },
   {
     "name": "FBLA Data Analysis 2025-26",
     "handle": "fbla-2025-26",
-    "thumbnail": "https://placehold.co/320x200",
-    "desc": "Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et.",
-    "body_html": "<h1>Hello</h1>\n<p>This is <strong>bold</strong>.</p>"
+    "thumbnail": "https://imgs.search.brave.com/XR3piULsDqsdlOX7-VtVh1u0g139PXSjqm32fPcPRak/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/ZmJsYS5vcmcvbWVk/aWEvMjAyNC8wNi9G/QkxBX0hpZ2hTY2hv/b2xfVmVydGljYWxf/Y29sb3ItTG9SZXMu/cG5n",
+    "desc": "I participated in FBLA in Data Analysis, where my group developed a presentation for a panel of judges. In this competition, we were given datasets on athletes who participated in the Olympics to act as a consulting company and give advice to the Olympic organizers for the 2028 Olympics, which were going to be held in Los Angeles. We processed the dataset through our own built and trained ML model to predict 2028 medal outcomes by country and generate recommendations for the organizers.",
+    "body_html": "<h2>Context</h2>\n<p>As part of the competition, we are part of a sports consulting company called “SportsFanatics that developed recommendations to plan the Olympic Games to supports 3 clients of the games, who are the individual athletes, the National Olympic Committees, and the city of LA that hosted the 2028 Olympics</p>\n<h2>Data Analysis</h2>\n<p>We were given 2 datasets for this presentation: one on the information of athletes who participated in the Olympics from 1896 to 2016, and the other being information on the National Olympic Committees sponsoring those athletes. We first merged the 2 datasets, and then filtered them to include only Summer Olympic results, since the 2028 Olympics are being held during the summer. We engineered 7 features of the athletes in the datasets and tested 3 different types of models, and landed on a random forest for our model. With the model, we were to predict the medal outcomes by country and provide recommendations to our clients.</p>"
   },
   {
     "name": "Science Fair 2025-26 Object Detection ML",
     "handle": "science-fair-2025-26",
-    "thumbnail": "https://placehold.co/320x200",
-    "desc": "Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et. Suspendisse placerat hendrerit libero, sit amet fermentum purus posuere et.",
-    "body_html": "<h1>Hello</h1>\n<p>This is <strong>bold</strong>.</p>"
+    "thumbnail": "https://imgs.search.brave.com/8_jPzIyWzTrSt4XHnreQ_hYIykdO4v2dgKTM3Kyn2To/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTE1/MDA3MjQyNy9waG90/by9hZXJpYWwtcGVk/ZXN0cmlhbi1jcm9z/c3dhbGstY3Jvc3Np/bmctdG9wLXZpZXcu/anBnP3M9NjEyeDYx/MiZ3PTAmaz0yMCZj/PTllak9pRVBfZGI0/UlY2Rjl1OS1GTHlz/cDQwR0JQM2ZIWWhq/WmotWUExb1U9",
+    "desc": "I was forced to participate in the Science Fair in my sophomore year. My partner and I decided to do data analysis as our category and focused on the problem of visually impaired individuals facing significant dangers when they cross the road. We solved this through the development of a machine learning-based object detection of the obstacles that a person would normally encounter at a crosswalk.",
+    "body_html": "<h2>Abstract</h2>\n<h3>We created an abstract of our research into this topic.</h3>\n<p>Visually impaired individuals face significant dangers at crosswalks. They typically rely on sound to avoid road hazards, but this is made harder due to bicycles and electric cars that make less sound. Machine learning-based object detection offers a solution because it does not rely on sound to detect obstacles and is highly adaptable to diverse situations. This study aims to test the hypothesis that as the obstacle type becomes larger and more structured, the detection accuracy of the model will increase compared to smaller or irregularly shaped obstacles. We downloaded pre-labeled images of four obstacle types: cars (control), bicycles, persons, and bags. They were then run through a pre-trained machine learning model (YOLOv8). Results were recorded in a Google Sheets data table tracking the detection accuracy for 10 trials per obstacle type. Detection accuracy was calculated for each obstacle type: cars 100.0% (10/10), bicycles 90.0% (9/10), persons 100.0% (10/10), and bags 90.0% (9/10). The hypothesis was supported. All data and notes were saved to a GitHub repository and backed up to external drives.</p>"
   }
 ]

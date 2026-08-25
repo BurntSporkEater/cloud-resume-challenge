@@ -14,7 +14,7 @@ export default function ProjectItem(props) {
             </div>
         </div>
         <NavLink className='thumb' to={`/projects/${project.handle}`}>
-        <img src={project.thumbnail}></img>
+          <img src={project.thumbnail}></img>
         </NavLink>
     </div>
   );

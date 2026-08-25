@@ -33,77 +33,45 @@ const resumeData = {
           "Led a team of 5 students in designing and building a robot for the VEX Robotics competition",
         ],
       },
-
-      {
-        id: 3,
-        title: "JOB",
-        subtitle: "very important job",
-        location: "Lorton, VA",
-        date: "2025 – 2026",
-        desc: [
-          "I JOBED too good",
-          "Attended regional VEX Robotics competition and performed maintenance on the robot",
-          "Led a team of 5 students in designing and building a robot for the VEX Robotics competition",
-        ],
-      },
     ],
     leadership: [
       {
-        id: 4,
+        id: 3,
         title: "VSA",
         subtitle: "Member",
         location: "Lorton, VA",
         date: "2025 – 2026",
         desc: [
-          "Responsibility or achievement 1",
-          "Responsibility or achievement 2",
-          "Responsibility or achievement 3",
-        ],
-      },
-
-      {
-        id: 5,
-        title: "PLACEHOLDER LEADERSHIP",
-        subtitle: "placeholder",
-        location: "Lorton, VA",
-        date: "2025 – 2026",
-        desc: [
-          "I LEADERED too good",
-          "Attended regional VEX Robotics competition and performed maintenance on the robot",
-          "Led a team of 5 students in designing and building a robot for the VEX Robotics competition",
+          "Participated in International Night as band of Lion Dance",
+          "Participated in Asia Night as band of Lion Dance",
         ],
       },
 
     ],
     skills: [
       {
-        id: 6,
+        id: 4,
         title: "Programming Languages",
         subtitle: "I'm a beginner in Python and Java.",
         location: "Lorton, VA",
         date: "2026",
         desc: [
-          "Responsibility or achievement 1",
-          "Responsibility or achievement 2",
-          "Responsibility or achievement 3",
+          "Took TJ Foundations Computer Science and AP Computer Science A for Java",
         ],
       },
 
       {
-        id: 7,
+        id: 5,
         title: "AWS Certified Cloud Practitioner",
         subtitle: "I passed the AWS Certified Cloud Practitioner exam.",
         location: "WoodBridge, VA",
         date: "Valid Till: 2026-2029",
         desc: [
-          "Responsibility or achievement 1",
-          "Responsibility or achievement 2",
-          "Responsibility or achievement 3",
         ],
       },
 
       {
-        id: 8,
+        id: 6,
         title: "Virginia Space Coast Scholars",
         subtitle: "I participated in the Virginia Space Coast Scholars program.",
         location: "Lorton, VA",
