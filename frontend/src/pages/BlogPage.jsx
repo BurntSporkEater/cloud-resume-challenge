@@ -1,5 +1,5 @@
 import React from 'react';
-import placehold from 'images/placehold.jpg'
+import intro_image from 'images/space-background.jpg'
 import 'css/pages/blog.css'
 import blogData from 'data/blogData.json'
 import linksData from 'data/linksData.json'
@@ -14,7 +14,7 @@ export default function BlogPage() {
             <h1>Khai Hoan Nguyen's Blog</h1>
             <ViewCounter></ViewCounter>
             <div className='intro-video'>
-                <img src={placehold}/>
+                <img src={intro_image}/>
             </div>
 
             <section className='links'>
